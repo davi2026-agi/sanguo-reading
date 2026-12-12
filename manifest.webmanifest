@@ -1,0 +1,10 @@
+{
+  "name": "Noor 光明",
+  "short_name": "Noor",
+  "description": "伊斯兰经典学习、心得记录与每日成长",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f4ee",
+  "theme_color": "#123d32"
+}
